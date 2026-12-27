@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO principal -->
+  <title>Barbería en Medellín, El Poblado | Lord 17 Barber</title>
+
+  <meta name="description" content="Barbería en Medellín para hombres: corte clásico y arreglo de barba en San Fernando Plaza, El Poblado. Agenda tu cita por WhatsApp." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Lord 17 Barber" />
+  <meta name="theme-color" content="#C6b276" />
+
+  <!-- Open Graph -->
+
+  <!-- TODO: agregar og:url cuando la web esté publicada. -->
+  <!-- TODO: agregar og:image con una fotografía real y una URL absoluta. -->
+
+  <!-- TODO SEO: agregar canonical cuando la dirección definitiva esté confirmada. -->
+
+  <!-- Favicon provisional -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💈</text></svg>" />
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <!-- Priorizar imagen principal -->
+  <link rel="preload" as="image" href="assets/img/plano_general.webp" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Datos estructurados del negocio -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Lord 17 Barber",
+  "alternateName": "Lord Barber",
+  "description": "Barbería clásica para hombres en San Fernando Plaza, El Poblado, Medellín.",
+  "telephone": "+573016350362",
+  "email": "Lord17Barber@gmail.com",
+  "foundingDate": "2017",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Carrera 43A #1-50, Local 45, San Fernando Plaza",
+    "addressLocality": "Medellín",
+    "addressRegion": "Antioquia",
+    "addressCountry": "CO"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 6.203737,
+    "longitude": -75.571165
+  },
+  "sameAs": ["https://www.instagram.com/lord17barber.oficial/"],
+  "areaServed": [
+    "El Poblado",
+    "Medellín"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "18:45"
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Corte clásico"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Arreglo de barba"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Corte y barba"
+      }
+    }
+  ]
+}
+  </script>
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:site_name" content="Lord 17 Barber" />
+  <meta property="og:title" content="Barbería en Medellín, El Poblado | Lord 17 Barber" />
+  <meta property="og:description" content="Barbería en Medellín para hombres: corte clásico y arreglo de barba en San Fernando Plaza, El Poblado. Agenda tu cita por WhatsApp." />
+  <meta name="twitter:card" content="summary" />
+</head>
+
+<body>
+
+  <!-- ===== ENCABEZADO PRINCIPAL ===== -->
+  <header class="header">
+    <div class="container">
+
+      <a href="index.html" class="nav-logo" aria-label="Lord 17 Barber, página de inicio">
+        <img
+          src="assets/img/Lord_Logo.svg"
+          alt="Logotipo de Lord 17 Barber"
+          class="nav-logo-icon"
+        />
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+
+          <li>
+            <a href="index.html" class="nav-link active" aria-current="page" data-translate="home">
+              Inicio
+            </a>
+          </li>
+
+          <li>
+            <a href="#services" class="nav-link" data-translate="services">
+              Servicios
+            </a>
+          </li>
+
+          <li>
+            <a href="#nosotros" class="nav-link" data-translate="about">
+              Nosotros
+            </a>
+          </li>
+
+          <li>
+            <a href="#location" class="nav-link" data-translate="location">
+              Ubicación
+            </a>
+          </li>
+
+          <li>
+            <a href="pricing.html" class="nav-link" data-translate="gallery">
+              Galería
+            </a>
+          </li>
+
+          <li>
+            <a href="contact.html" class="btn btn-primary nav-cta" data-translate="bookAppointment">
+              Agenda tu cita
+            </a>
+          </li>
+
+          <!-- El texto del botón lo controla translations.js -->
+          <li>
+            <button
+              type="button"
+              class="btn btn-outline-light-2"
+              id="languageToggle"
+              aria-label="Cambiar idioma">
+              EN
+            </button>
+          </li>
+
+        </ul>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-label="Abrir menú de navegación"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </nav>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ===== PRESENTACIÓN PRINCIPAL ===== -->
+    <section class="hero" id="home" aria-labelledby="home-title">
+
+      <div class="hero-bg">
+        <img
+          src="assets/img/plano_general.webp"
+          alt="Interior de Lord 17 Barber en San Fernando Plaza, Medellín"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="container">
+        <div class="hero-text">
+
+          <span class="hero-eyebrow" data-translate="heroEyebrow">
+            Desde 2017 · Barbería clásica para hombres
+          </span>
+
+          <!-- H1 principal: servicio y ubicación -->
+          <h1 class="hero-title" id="home-title">
+            <span data-translate="heroTitle">
+              Más que una barbería,
+            </span>
+
+            <br />
+
+            <span class="hero-subtitle" data-translate="heroSubtitle">
+              una experiencia.
+            </span>
+          </h1>
+
+          <p class="hero-tagline">
+            Lord 17 Barber
+          </p>
+
+          <p class="hero-desc" data-translate="heroDescription">
+            Un espacio para el caballero que cuida su imagen. Haz una pausa en tu agenda, disfruta una bebida de cortesía y déjate atender en San Fernando Plaza.
+          </p>
+
+          <div class="hero-actions">
+
+            <a href="contact.html" class="btn btn-primary" data-translate="bookNow">
+              Reservar ahora
+            </a>
+
+            <a href="#services" class="btn btn-outline-light" data-translate="learnMore">
+              Conoce más
+            </a>
+
+          </div>
+
+          <div class="hero-badge-row">
+
+            <div class="hero-badge">
+              <span class="hero-badge-num">9+</span>
+              <span class="hero-badge-label" data-translate="heroBadgeYears">
+                Años atendiendo caballeros
+              </span>
+            </div>
+
+            <!-- <div class="hero-badge">
+              <span class="hero-badge-num">Medellín</span>
+              <span class="hero-badge-label" data-translate="heroBadgeLocation">
+                San Fernando Plaza
+              </span>
+            </div> -->
+
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ===== SERVICIOS ===== -->
+    <section class="section" id="services" aria-labelledby="services-title">
+
+      <div class="container">
+
+        <div class="section-head reveal">
+
+          <span class="section-tag" data-translate="whatWeDo">
+            Lo que hacemos
+          </span>
+
+          <h2 class="section-title" id="services-title" data-translate="ourServices">
+            Nuestros servicios
+          </h2>
+
+          <p class="section-sub" data-translate="servicesDescription">
+            Cada servicio incluye atención personalizada, limpieza facial suave con vapor y tónico sin alcohol, para que salgas fresco e impecable. Reserva fácil y rápido por WhatsApp.
+          </p>
+
+        </div>
+
+        <div class="services-grid">
+
+          <!-- SERVICIO 1 -->
+          <article class="service-card reveal">
+
+            <div class="service-card-media">
+              <img
+                src="assets/img/service-1.webp"
+                alt="Barbero realizando un corte clásico masculino"
+                loading="lazy"
+                decoding="async"
+              />
+
+              
+            </div>
+
+            <div class="service-card-body">
+
+              <h3 data-translate="classicHaircut">
+                Corte clásico
+              </h3>
+
+              <p data-translate="classicHaircutDescription">
+                Corte de cabello masculino con atención al estilo, la forma y los detalles del acabado.
+              </p>
+
+              <!-- TODO: confirmar el servicio y completar qué incluye. -->
+              <!-- TODO: agregar precio en COP si se decide publicarlo. -->
+
+              <a href="contact.html" class="service-card-link" data-translate="askAboutService">
+                Reservar →
+              </a>
+
+            </div>
+          </article>
+
+
+          <!-- SERVICIO 2 -->
+          <article class="service-card reveal">
+
+            <div class="service-card-media">
+              <img
+                src="assets/img/service-2.webp"
+                alt="Detalle del arreglo y perfilado de barba masculina"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="service-card-body">
+
+              <h3 data-translate="beardGrooming">
+                Arreglo de barba
+              </h3>
+
+              <p data-translate="beardGroomingDescription">
+                Perfilado y cuidado de la barba para lograr una apariencia definida y prolija.
+              </p>
+
+              <!-- TODO: confirmar nombre, alcance y descripción del servicio. -->
+
+              <a href="contact.html" class="service-card-link" data-translate="askAboutService">
+                Reservar →
+              </a>
+
+            </div>
+          </article>
+
+
+          <!-- SERVICIO 3 -->
+          <article class="service-card reveal">
+
+            <div class="service-card-media">
+              <img
+                src="assets/img/service-3.webp"
+                alt="Resultado de un servicio de barbería clásica masculina"
+                loading="lazy"
+                decoding="async"
+              />
+
+            </div>
+
+            <div class="service-card-body">
+
+              <h3 data-translate="haircutBeard">
+                Corte y barba
+              </h3>
+
+              <p data-translate="haircutBeardDescription">
+                La experiencia completa del caballero: cabello y barba en armonía, en una sola visita.
+              </p>
+
+              <!-- TODO: confirmar que se ofrece como servicio combinado. -->
+
+              <a href="contact.html" class="service-card-link" data-translate="askAboutService">
+                Reservar →
+              </a>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== SOBRE LA BARBERÍA ===== -->
+    <section class="section section--alt" id="nosotros" aria-labelledby="about-title">
+
+      <div class="container">
+
+        <div class="about-split">
+
+          <div class="about-media reveal">
+
+            <div class="about-exp">
+              <span class="about-exp-num">2017</span>
+              <span class="about-exp-label" data-translate="aboutExpLabel">
+                Año de fundación
+              </span>
+            </div>
+
+            <div class="about-media-main">
+              <img
+                src="assets/img/about.webp"
+                alt="Barbero de Lord 17 Barber realizando un corte de barba clásica masculina"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="about-media-accent">
+              <!-- Imagen decorativa -->
+              <img
+                src="assets/img/about_2.webp"
+                alt="Logo de Lord 17 Barber en San Fernando Plaza, Medellín"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+          </div>
+
+
+          <div class="about-copy reveal">
+
+            <span class="section-tag" data-translate="aboutTag">
+              Nuestra historia
+            </span>
+
+            <h2 id="about-title" data-translate="aboutTitle">
+              El oficio de ser caballero.
+            </h2>
+
+            <p class="lead" data-translate="aboutLead">
+              En Lord 17 Barber entendemos la barbería como un oficio: técnica, precisión y buen servicio en cada visita.
+            </p>
+
+            <p data-translate="aboutParagraph1">
+              Abrimos nuestras puertas en 2017 con una idea clara: rescatar la esencia de la barbería clásica y ofrecer a cada hombre un lugar donde se sienta bien atendido.
+            </p>
+
+            <p data-translate="aboutParagraph2">
+              Sabemos que el tiempo de un caballero es valioso y que su imagen habla antes que él. Por eso escuchamos lo que buscas, te asesoramos según tu estilo y cuidamos cada detalle, porque en Lord 17 Barber tú eres el primer caballero.
+            </p>
+
+            <ul class="about-features">
+
+              <li class="about-feature" data-translate="aboutFeature1">
+                Barberos expertos
+              </li>
+
+              <li class="about-feature" data-translate="aboutFeature2">
+                Reserva fácil y rápida
+              </li>
+
+              <li class="about-feature" data-translate="aboutFeature3">
+                Parqueadero disponible
+              </li>
+
+              <li class="about-feature" data-translate="aboutFeature4">
+                Asesoría de estilo
+              </li>
+
+            </ul>
+
+            <a href="#team" class="btn btn-primary" data-translate="learnMoreBarbers">
+              Conoce a nuestros barberos
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+<!-- ===== BARBEROS ===== -->
+    <section class="section" id="team">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <span class="section-tag" data-translate="barbersTag">Nuestro equipo</span>
+          <h2 class="section-title" data-translate="learnMoreBarbers">
+            Conoce a nuestros barberos
+          </h2>
+          <p class="section-sub" data-translate="barbersDescription">
+            Profesionales dedicados al arte de la barbería clásica.
+          </p>
+        </div>
+
+        <div class="team-grid">
+
+          <!-- BARBERO 1 -->
+          <article class="team-card reveal">
+            <div class="team-card-photo">
+              <img
+                src="assets/img/team-1.jpg"
+                alt="Barbero de Lord 17 Barber"
+                loading="lazy"
+              />
+              <div class="team-card-social">
+                <!-- Agregar redes reales cuando estén disponibles -->
+              </div>
+            </div>
+
+            <div class="team-card-body">
+              <h3 data-translate="barberName">Nombre del barbero</h3>
+              <div class="team-role" data-translate="barberRole">Barbero profesional</div>
+              <p class="team-bio" data-translate="barberBio1">
+                Experiencia, precisión y atención al detalle en cada corte.
+              </p>
+            </div>
+          </article>
+
+          <!-- BARBERO 2 
+          <article class="team-card reveal">
+            <div class="team-card-photo">
+              <img
+                src="assets/img/team-2.jpg"
+                alt="Barbero de Lord 17 Barber"
+                loading="lazy"
+              />
+              <div class="team-card-social">
+              </div>
+            </div>
+
+            <div class="team-card-body">
+              <h3 data-translate="barberName">Nombre del barbero</h3>
+              <div class="team-role" data-translate="barberRole">Barbero profesional</div>
+              <p class="team-bio">
+                Dedicación al oficio y cuidado de los detalles.
+              </p>
+            </div>
+          </article>-->
+
+          <!-- BARBERO 3 -->
+          <article class="team-card reveal">
+            <div class="team-card-photo">
+              <img
+                src="assets/img/team-3.jpg"
+                alt="Barbero de Lord 17 Barber"
+                loading="lazy"
+              />
+              <div class="team-card-social">
+              </div>
+            </div>
+
+            <div class="team-card-body">
+              <h3 data-translate="barberName">Nombre del barbero</h3>
+              <div class="team-role" data-translate="barberRole">Barbero profesional</div>
+              <p class="team-bio" data-translate="barberBio3">
+                Técnica y atención personalizada para cada cliente.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ===== UBICACIÓN Y CONTACTO ===== -->
+    <section
+      class="section section--alt"
+      id="location"
+      aria-labelledby="location-title"
+    >
+
+      <div class="container">
+
+        <div class="section-head reveal">
+
+          <span class="section-tag" data-translate="findUs">
+            Encuéntranos
+          </span>
+
+          <h2 class="section-title" id="location-title" data-translate="findUsDescription">
+            Barbería en Medellín
+          </h2>
+
+          <p class="section-sub" data-translate="findUsDirection">
+            Visítanos en El Poblado, Medellín.
+          </p>
+
+        </div>
+
+
+        <div class="contact-split">
+
+          <!-- INFORMACIÓN DE CONTACTO -->
+          <div class="contact-info reveal">
+
+            <h3 data-translate="findUs">
+              Encuéntranos
+            </h3>
+            
+
+            <!-- DIRECCIÓN -->
+            <div class="contact-item">
+
+              <div class="contact-item-icon" aria-hidden="true">⌖</div>
+
+              <div>
+                <div class="contact-item-label" data-translate="address">
+                  Dirección
+                </div>
+
+                <div class="contact-item-text">
+                  Carrera 43A #1-50, Local 45, San Fernando Plaza, Medellín, Antioquia.
+                </div>
+              </div>
+
+            </div>
+
+
+            <!-- TELÉFONO -->
+            <div class="contact-item">
+
+              <div class="contact-item-icon" aria-hidden="true">✆</div>
+
+              <div>
+                <div class="contact-item-label" data-translate="phone">
+                  Teléfono
+                </div>
+
+                <div class="contact-item-text">
+                  <a href="tel:+573016350362">
+                    +57 301 635 0362
+                  </a>
+                </div>
+              </div>
+
+            </div>
+
+
+            <!-- CORREO -->
+            <div class="contact-item">
+
+              <div class="contact-item-icon" aria-hidden="true">✉</div>
+
+              <div>
+                <div class="contact-item-label" data-translate="email">
+                  Correo electrónico
+                </div>
+
+                <div class="contact-item-text">
+                  <a href="mailto:Lord17Barber@gmail.com">
+                    Lord17Barber@gmail.com
+                  </a>
+                </div>
+              </div>
+
+            </div>
+
+
+            <!-- HORARIOS -->
+            <div class="contact-item contact-item--alt">
+
+              <div class="contact-item-icon" aria-hidden="true">◷</div>
+
+              <div class="contact-hours">
+
+                <div class="contact-item-label" data-translate="openingHours">
+                  Horarios de atención
+                </div>
+
+                <!-- IMPORTANTE: confirmar horarios con el propietario. -->
+
+                <ul class="hours-grid">
+
+                  <li>
+                    <span class="hours-day" data-translate="monday">Lunes</span>
+                    <span class="hours-time" >09:00–18:45</span>
+                  </li>
+
+                  <li>
+                    <span class="hours-day" data-translate="tuesday">Martes</span>
+                    <span class="hours-time">09:00–18:45</span>
+                  </li>
+
+                  <li>
+                    <span class="hours-day" data-translate="wednesday">Miércoles</span>
+                    <span class="hours-time">09:00–18:45</span>
+                  </li>
+
+                  <li>
+                    <span class="hours-day" data-translate="thursday">Jueves</span>
+                    <span class="hours-time">09:00–18:45</span>
+                  </li>
+
+                  <li>
+                    <span class="hours-day" data-translate="friday">Viernes</span>
+                    <span class="hours-time">09:00–18:45</span>
+                  </li>
+
+                  <li>
+                    <span class="hours-day" data-translate="saturday">Sábado</span>
+                    <span class="hours-time">09:00–18:45</span>
+                  </li>
+
+                  <li>
+                    <span class="hours-day" data-translate="sunday">Domingo</span>
+                    <span class="hours-time closed" data-translate="closed">Cerrado</span>
+                  </li>
+
+                </ul>
+
+              </div>
+            </div>
+
+            <a
+              class="btn btn-primary"
+              href="https://wa.me/573016350362"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-translate="whatsapp"
+            >
+              Reservar por WhatsApp
+            </a>
+
+          </div>
+
+
+          <!-- MAPA -->
+          <div class="map-wrap">
+
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d247.90335079392656!2d-75.5711646799067!3d6.203737488497756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4682811c3dd14f%3A0xdfb1acc703dcad!2sLord%20Barber!5e0!3m2!1ses-419!2sco!4v1797902062294!5m2!1ses-419!2sco"
+              title="Mapa de ubicación de Lord 17 Barber en San Fernando Plaza, Medellín"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+
+            <a class="btn btn-primary" style="position:absolute; left:16px; bottom:32px; z-index:2;" href="https://www.google.com/maps/search/?api=1&amp;query=Lord+Barber+San+Fernando+Plaza+Medellin" target="_blank" rel="noopener noreferrer" data-translate="directions">Cómo llegar</a>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== LLAMADO A RESERVAR ===== -->
+    <section class="cta-band">
+
+      <div class="container reveal">
+
+        <h2 data-translate="ctaTitle1">
+          Reserva tu próxima cita
+        </h2>
+
+        <p data-translate="ctaText1">
+          Conoce nuestros servicios y contáctanos para coordinar tu reserva.
+        </p>
+
+        <a href="contact.html" class="btn btn-gold" data-translate="bookNow">
+          Reservar ahora
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- INFORMACIÓN DE LA MARCA -->
+        <div class="footer-about">
+
+          <a
+            href="index.html"
+            class="nav-logo"
+            aria-label="Lord 17 Barber, página de inicio"
+          >
+            <img
+              src="assets/img/Lord_Logo.svg"
+              alt="Logotipo de Lord 17 Barber"
+              class="nav-logo-icon"
+            />
+          </a>
+
+          <p data-translate="footerDesc">
+            Barbería clásica para hombres en San Fernando Plaza, Medellín. Tradición, estilo y atención personalizada desde 2017.
+          </p>
+
+          <div class="footer-social">
+            <a href="https://www.instagram.com/lord17barber.oficial/" aria-label="Instagram de Lord 17 Barber" target="_blank" rel="noopener noreferrer">📷</a>
+
+
+            <a
+              href="https://wa.me/573016350362"
+              aria-label="Contactar a Lord 17 Barber por WhatsApp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              💬
+            </a>
+
+            <a
+              href="mailto:Lord17Barber@gmail.com"
+              aria-label="Enviar correo a Lord 17 Barber"
+            >
+              ✉
+            </a>
+
+          </div>
+        </div>
+
+
+        <!-- ENLACES RÁPIDOS -->
+        <div>
+
+          <h4 data-translate="quickLinks">
+            Enlaces rápidos
+          </h4>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="index.html" data-translate="home">Inicio</a>
+            </li>
+
+            <li>
+              <a href="#nosotros" data-translate="about">Nosotros</a>
+            </li>
+
+            <li>
+              <a href="#services" data-translate="services">Servicios</a>
+            </li>
+
+            <li>
+              <a href="pricing.html" data-translate="gallery">Galería</a>
+            </li>
+
+            <li>
+              <a href="contact.html" data-translate="contact">Contacto</a>
+            </li>
+
+            <li>
+              <a href="work.html" data-translate="workUs" >Trabaja con nosotros</a>
+            </li>
+
+          </ul>
+        </div>
+
+
+        <!-- SERVICIOS -->
+        <div>
+
+          <h4 data-translate="services">
+            Servicios
+          </h4>
+
+          <ul class="footer-links">
+
+            <!-- Confirmar servicios antes de publicar. -->
+
+            <li>
+              <a href="#services" data-translate="classicHaircut">
+                Corte clásico
+              </a>
+            </li>
+
+            <li>
+              <a href="#services" data-translate="beardGrooming">
+                Arreglo de barba
+              </a>
+            </li>
+
+            <li>
+              <a href="#services" data-translate="haircutBeard">
+                Corte y barba
+              </a>
+            </li>
+
+          </ul>
+        </div>
+
+
+        <!-- CONTACTO -->
+        <div>
+
+          <h4 data-translate="findUs">
+            Encuéntranos
+          </h4>
+
+          <ul class="footer-contact">
+
+            <li>
+              <span class="fc-icon" aria-hidden="true">⌖</span>
+              Carrera 43A #1-50, Local 45, San Fernando Plaza, Medellín, Antioquia.
+            </li>
+
+            <li>
+              <span class="fc-icon" aria-hidden="true">✆</span>
+              <a href="tel:+573016350362">+57 301 635 0362</a>
+            </li>
+
+            <li>
+              <span class="fc-icon" aria-hidden="true">✉</span>
+              <a href="mailto:Lord17Barber@gmail.com">Lord17Barber@gmail.com</a>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+
+
+      <div class="footer-bottom">
+        <p>
+          © <span data-year>2026</span> Lord 17 Barber. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- BOTÓN VOLVER ARRIBA -->
+  <button
+    class="back-to-top"
+    type="button"
+    aria-label="Volver al inicio"
+  >
+    ↑
+  </button>
+
+
+  <!-- JAVASCRIPT -->
+  <!-- Se conserva el orden original hasta revisar ambos archivos. -->
+  <script src="assets/js/main.js"></script>
+  <script src="./assets/js/translations.js"></script>
+
+</body>
+</html>

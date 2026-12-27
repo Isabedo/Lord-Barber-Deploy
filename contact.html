@@ -1,0 +1,524 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Reservar cita en barbería en Medellín | Lord 17 Barber</title>
+  <meta name="description" content="Agenda tu cita en Lord 17 Barber, barbería en El Poblado, Medellín: corte de cabello, arreglo de barba o corte y barba." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#C6b276" />
+
+
+  <!-- TODO: agregar og:image y canonical cuando tengas la URL definitiva. -->
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💈</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:site_name" content="Lord 17 Barber" />
+  <meta property="og:title" content="Reservar cita en barbería en Medellín | Lord 17 Barber" />
+  <meta property="og:description" content="Agenda tu cita en Lord 17 Barber, barbería en El Poblado, Medellín: corte de cabello, arreglo de barba o corte y barba." />
+  <meta name="twitter:card" content="summary" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container">
+
+      <a href="index.html" class="nav-logo" aria-label="Lord 17 Barber, inicio">
+        <img src="assets/img/Lord_Logo.svg" alt="Lord 17 Barber" class="nav-logo-icon" />
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+
+          <li><a href="index.html" class="nav-link" data-translate="home">Inicio</a></li>
+          <li><a href="index.html#services" class="nav-link" data-translate="services">Servicios</a></li>
+          <li><a href="index.html#nosotros" class="nav-link" data-translate="about">Nosotros</a></li>
+          <li><a href="index.html#location" class="nav-link" data-translate="location">Ubicación</a></li>
+          <li><a href="pricing.html" class="nav-link" data-translate="gallery">Galería</a></li>
+
+          <li>
+            <a href="contact.html" class="btn btn-primary nav-cta active" aria-current="page" data-translate="bookAppointment">
+              Agenda tu cita
+            </a>
+          </li>
+
+          <li>
+            <button type="button" class="btn btn-outline-light-2" id="languageToggle" aria-label="Cambiar idioma">
+              EN
+            </button>
+          </li>
+
+        </ul>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ===== FORMULARIO DE RESERVA ===== -->
+    <section class="section">
+      <div class="container">
+
+        <div class="contact-split contact-booking-split">
+
+          <!-- IMAGEN -->
+          <div class="contact-media reveal">
+            <img
+              src="assets/img/contact.webp"
+              alt="Espacio de Lord 17 Barber en Medellín"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+
+
+          <!-- FORMULARIO -->
+          <div class="form-card reveal">
+
+            <h1 class="form-title" data-translate="bookAppointment">
+              Agenda tu cita
+            </h1>
+
+            <p data-translate="formDescription">
+              Completa tus datos y prepara tu solicitud de cita. Se abrirá WhatsApp para que puedas enviarla directamente.
+            </p>
+
+            <!--
+              IMPORTANTE:
+              No usar data-form aquí. El envío se gestiona con el
+              JavaScript de esta página para evitar conflictos
+              con el antiguo formulario de la plantilla.
+            -->
+
+            <form class="form" id="whatsappBookingForm">
+
+              <!-- NOMBRE Y TELÉFONO -->
+              <div class="form-row">
+
+                <div class="form-group">
+                  <label class="form-label" for="name">
+                    <span data-translate="name">Nombre completo</span> <span>*</span>
+                  </label>
+
+                  <input
+                    class="form-input"
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="Tu nombre"
+                    data-translate-placeholder="namePlaceholder"
+                    autocomplete="name"
+                    minlength="2"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="phone">
+                    <span data-translate="phone">Teléfono</span> <span>*</span>
+                  </label>
+
+                  <input
+                    class="form-input"
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="Tu número de contacto"
+                    data-translate-placeholder="phonePlaceholder"
+                    autocomplete="tel"
+                    required
+                  />
+                </div>
+
+              </div>
+
+
+              <!-- CORREO Y SERVICIO -->
+              <div class="form-row">
+
+                <div class="form-group">
+                  <label class="form-label" for="email" data-translate="email">
+                    Correo electrónico
+                  </label>
+
+                  <input
+                    class="form-input"
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="correo@ejemplo.com"
+                    data-translate-placeholder="emailPlaceholder"
+                    autocomplete="email"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="service">
+                    <span data-translate="services">Servicios</span> <span>*</span>
+                  </label>
+
+                  <select class="form-select" id="service" name="service" required>
+                    <option value="" disabled selected data-translate="chooseService">
+                      Selecciona un servicio
+                    </option>
+
+                    <!-- TODO: confirmar los servicios exactos con el propietario. -->
+                    <option value="Corte de cabello" data-translate="serviceHaircut">
+                      Corte de cabello
+                    </option>
+                    <option value="Arreglo de barba" data-translate="serviceBeard">
+                      Arreglo de barba
+                    </option>
+                    <option value="Corte y barba" data-translate="serviceHaircutBeard">
+                      Corte y barba
+                    </option>
+                  </select>
+                </div>
+
+              </div>
+
+
+              <!-- FECHA Y HORA -->
+              <div class="form-row">
+
+                <div class="form-group">
+
+                  <label class="form-label" for="date">
+                    <span data-translate="date">Fecha preferida</span> <span>*</span>
+
+                    <span class="form-help" tabindex="0" aria-label="Información sobre la fecha">
+                      ⓘ
+                      <span class="form-help-popover" role="tooltip" data-translate="dateHelp">
+                        Selecciona la fecha en la que te gustaría visitarnos. La solicitud estará sujeta a confirmación.
+                      </span>
+                    </span>
+                  </label>
+
+                  <input
+                    class="form-input"
+                    id="date"
+                    name="date"
+                    type="date"
+                    required
+                  />
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label class="form-label" for="time">
+                    <span data-translate="time">Hora preferida</span> <span>*</span>
+
+                    <span class="form-help" tabindex="0" aria-label="Información sobre la disponibilidad">
+                      ⓘ
+                      <span class="form-help-popover" role="tooltip" data-translate="timeHelp">
+                        El horario que selecciones es una preferencia, no una reserva confirmada. Te contactaremos para verificar la disponibilidad.
+                      </span>
+                    </span>
+                  </label>
+
+                  <input
+                    class="form-input"
+                    id="time"
+                    name="time"
+                    type="time"
+                    required
+                  />
+
+                </div>
+
+              </div>
+
+
+              <!-- BARBERO -->
+              <div class="form-group">
+
+                <label class="form-label" for="barber">
+                  <span data-translate="preferredBarber">Barbero de preferencia</span>
+
+                  <span class="form-help" tabindex="0" aria-label="Información sobre la elección del barbero">
+                    ⓘ
+                    <span class="form-help-popover" role="tooltip" data-translate="barberHelp">
+                      Puedes seleccionar un barbero si tienes preferencia. Si no lo conoces, selecciona No tengo preferencia.
+                    </span>
+                  </span>
+                </label>
+
+                <select class="form-select" id="barber" name="barber">
+
+                  <option value="No tengo preferencia" selected data-translate="noPreference">
+                    No tengo preferencia
+                  </option>
+                  
+                  <option value="Barbero1" >
+                    Barbero 1
+                  </option>
+
+                  <option value="Barbero2">
+                    Barbero 2
+                  </option>
+
+                </select>
+
+              </div>
+
+
+              <!-- MENSAJE ADICIONAL -->
+              <div class="form-group">
+
+                <label class="form-label" for="message" data-translate="message">
+                  Mensaje adicional
+                </label>
+
+                <textarea
+                  class="form-textarea"
+                  id="message"
+                  name="message"
+                  data-translate-placeholder="messagePlaceholder"
+                  placeholder="Cuéntanos si tienes alguna solicitud especial..."
+                  rows="4"
+                ></textarea>
+
+              </div>
+
+
+              <!-- RESPUESTA -->
+              <div class="form-ok" id="formOk" role="status" aria-live="polite"></div>
+
+              <div class="form-err" id="formErr" role="alert" aria-live="assertive"></div>
+
+
+              <!-- ENVÍO -->
+              <button class="btn btn-primary" type="submit" data-translate="submit">
+                Enviar a WhatsApp
+              </button>
+
+              <p class="form-disclaimer" data-translate="bookingDisclaimer">
+                El envío de esta solicitud no confirma la cita. La disponibilidad será confirmada por nuestro equipo a través de WhatsApp.
+              </p>
+
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-band">
+      <div class="container reveal">
+
+        <h2 data-translate="ctaTitle2">¿Quieres hacer parte de nuestro equipo?</h2>
+
+        <p data-translate="ctaText2">
+          Contáctanos para conocer nuestras oportunidades de empleo.
+        </p>
+
+        <a href="work.html" class="btn btn-gold" data-translate="applyNowContact">
+          Aplica ahora
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-about">
+
+          <a href="index.html" class="nav-logo" aria-label="Lord 17 Barber, inicio">
+            <img src="assets/img/Lord_Logo.svg" alt="Lord 17 Barber" class="nav-logo-icon" />
+          </a>
+
+          <p data-translate="footerDesc">
+            Barbería clásica para hombres en San Fernando Plaza, Medellín. Tradición, estilo y atención personalizada desde 2017.
+          </p>
+
+          <div class="footer-social">
+            <a href="https://www.instagram.com/lord17barber.oficial/" aria-label="Instagram de Lord 17 Barber" target="_blank" rel="noopener noreferrer">📷</a>
+            <a href="https://wa.me/573016350362" aria-label="WhatsApp de Lord 17 Barber" target="_blank" rel="noopener noreferrer">💬</a>
+            <a href="mailto:Lord17Barber@gmail.com" aria-label="Correo de Lord 17 Barber">✉</a>
+          </div>
+
+        </div>
+
+
+        <div>
+          <h4 data-translate="quickLinks">Enlaces rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" data-translate="home">Inicio</a></li>
+            <li><a href="index.html#services" data-translate="services">Servicios</a></li>
+            <li><a href="index.html#nosotros" data-translate="about">Nosotros</a></li>
+            <li><a href="pricing.html" data-translate="gallery">Galería</a></li>
+            <li><a href="contact.html" data-translate="contact">Contacto</a></li>
+            <li><a href="work.html" data-translate="workUs">Trabaja con nosotros</a></li>
+          </ul>
+        </div>
+
+
+        <div>
+          <h4 data-translate="services">Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#services" data-translate="classicHaircut">Corte clásico</a></li>
+            <li><a href="index.html#services" data-translate="beardGrooming">Arreglo de barba</a></li>
+            <li><a href="index.html#services" data-translate="haircutBeard">Corte y barba</a></li>
+          </ul>
+        </div>
+
+
+        <div>
+          <h4 data-translate="findUs">Encuéntranos</h4>
+          <ul class="footer-contact">
+            <li>⌖ Carrera 43A #1-50, Local 45, San Fernando Plaza, Medellín.</li>
+            <li>✆ <a href="tel:+573016350362">+57 301 635 0362</a></li>
+            <li>✉ <a href="mailto:Lord17Barber@gmail.com">Lord17Barber@gmail.com</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Lord 17 Barber. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <button class="back-to-top" type="button" aria-label="Volver al inicio">↑</button>
+
+
+  <!-- SCRIPTS -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/translations.js"></script>
+
+  <!-- ENVÍO DEL FORMULARIO A WHATSAPP -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+      const form = document.getElementById("whatsappBookingForm");
+
+      if (!form) return;
+
+      // WhatsApp de la barbería.
+
+      const WHATSAPP_NUMBER = "573016350362";
+
+      const formOk = document.getElementById("formOk");
+      const formErr = document.getElementById("formErr");
+
+      const dateInput = document.getElementById("date");
+
+      // Evitar que se puedan elegir fechas anteriores a hoy.
+      const now = new Date();
+      const localToday = new Date(
+        now.getTime() - now.getTimezoneOffset() * 60000
+      ).toISOString().split("T")[0];
+
+      dateInput.min = localToday;
+
+
+      form.addEventListener("submit", (event) => {
+
+        event.preventDefault();
+
+        formOk.classList.remove("show");
+        formErr.classList.remove("show");
+
+        // Validación nativa de los campos obligatorios.
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        // Evitar enviar a un número sin configurar.
+        if (!/^[0-9]{10,15}$/.test(WHATSAPP_NUMBER)) {
+
+          formErr.textContent =
+            "El número de WhatsApp todavía no está configurado. Reemplaza WHATSAPP_NUMBER en el código para probar el formulario.";
+
+          formErr.classList.add("show");
+          return;
+        }
+
+        // Recuperar información del formulario.
+        const name = document.getElementById("name").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const service = document.getElementById("service").value;
+        const date = document.getElementById("date").value;
+        const time = document.getElementById("time").value;
+        const barber = document.getElementById("barber").value;
+        const additionalMessage = document.getElementById("message").value.trim();
+
+        // Construir el mensaje.
+        const lines = [
+          "Hola, quisiera solicitar una cita en Lord 17 Barber.",
+          "",
+          "INFORMACIÓN DEL CLIENTE",
+          "Nombre: " + name,
+          "Teléfono de contacto: " + phone,
+          "Correo: " + (email || "No proporcionado"),
+          "",
+          "SOLICITUD DE CITA",
+          "Servicio: " + service,
+          "Fecha preferida: " + date,
+          "Hora preferida: " + time,
+          "Barbero: " + barber,
+          "",
+          "Mensaje adicional: " + (additionalMessage || "Ninguno"),
+          "",
+          "Entiendo que la fecha y hora están sujetas a confirmación."
+        ];
+
+        const message = lines.join("\n");
+
+        const whatsappURL =
+          "https://wa.me/" +
+          WHATSAPP_NUMBER +
+          "?text=" +
+          encodeURIComponent(message);
+
+        // Abrir WhatsApp en otra pestaña.
+        window.open(whatsappURL, "_blank", "noopener,noreferrer");
+
+        const isEnglish = document.documentElement.lang.startsWith("en");
+
+        formOk.textContent = isEnglish
+          ? "WhatsApp has opened with your request. Review the message and press Send. Your appointment is not confirmed until our team replies."
+          : "WhatsApp se ha abierto con tu solicitud. Revisa el mensaje y pulsa Enviar. Tu cita no estará confirmada hasta recibir respuesta de nuestro equipo.";
+
+        formOk.classList.add("show");
+
+      });
+
+    });
+  </script>
+
+</body>
+</html>
