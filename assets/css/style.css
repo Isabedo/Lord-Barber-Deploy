@@ -2472,3 +2472,18 @@ html { scroll-behavior: smooth; }
 @media (max-width: 720px) {
   .career-grid2 { grid-template-columns: minmax(0, 1fr); }
 }
+/* Menú móvil cerrado: se oculta sin salirse de la pantalla */
+@media (max-width: 980px) {
+  html { overflow-x: clip; }
+  .nav-links {
+    transform: none;
+    clip-path: inset(0 0 0 100%);
+    visibility: hidden;
+    transition: clip-path var(--transition), visibility var(--transition);
+  }
+  .nav-links.open {
+    transform: none;
+    clip-path: inset(0 0 0 0);
+    visibility: visible;
+  }
+}
